@@ -1,4 +1,4 @@
-# MoodTune — Applied AI System
+# MusicTune — Applied AI System
 
 **GitHub:** https://github.com/TabarekAyad/applied-ai-system-project
 
